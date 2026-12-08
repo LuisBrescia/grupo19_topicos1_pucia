@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# dados locais (banco, uploads, vetores) e segredos
+backend/data/
+.env
+!.env.example
+# Node
+node_modules/
+dist/
